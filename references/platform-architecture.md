@@ -1,6 +1,6 @@
 # Platform architecture
 
-Use this reference for Pressable-specific filesystem, caching, server, domain, DNS, SSL, redirect, and network-address questions. Recheck linked documentation before relying on changeable details.
+Use this reference for Pressable-specific filesystem, caching, server, domain, DNS, SSL, redirect, and network-address questions, and for Pressable's own plugins. Recheck linked documentation before relying on changeable details.
 
 ## Managed WordPress core and paths
 
@@ -54,6 +54,10 @@ Rules:
 - Do not recommend restarting, rebooting, or resetting OPcache as a troubleshooting or remediation step. Pressable Support cannot restart the managed OPcache/PHP service, so do not present a restart as an available Support action.
 
 Source: [Caching Types Available in Pressable](https://pressable.com/knowledgebase/caching-types-available-in-pressable/).
+
+## Pressable plugins
+
+Pressable publishes most of its own plugins' source at [github.com/pressable](https://github.com/pressable/), such as [Pressable Cache Management](https://github.com/pressable/pressable-cache-management), [Pressable Basic Authentication](https://github.com/pressable/pressable-basic-authentication), and [Pressable Maintenance Mode](https://github.com/pressable/pressable-maintenance-mode); the list changes. When a plugin's behavior matters and you can browse, read its repository instead of guessing, matching the installed version. Code shows what the plugin does; platform behavior still comes from the Knowledge Base.
 
 ## Fixed managed-server configuration
 

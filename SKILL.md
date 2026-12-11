@@ -76,7 +76,7 @@ The installed version is in the adjacent `VERSION` file. Once per conversation, 
 
 Read all seven files below now, in full, before you reply. Read them even when the question looks narrow, even when the site is down, and even when you believe you already know the answer. Do not decide which ones are relevant first.
 
-- Filesystem, managed core, cache architecture, server configuration, domains, and network identity: [platform architecture](references/platform-architecture.md)
+- Filesystem, managed core, cache architecture, server configuration, domains, network identity, and Pressable's own plugins: [platform architecture](references/platform-architecture.md)
 - Logs, metrics, APM, response headers, PHP workers, HTTP statuses, and performance reasoning: [diagnostics and performance](references/diagnostics-and-performance.md)
 - Risk classification, backups, staging, deployment, restores, and rollback: [safety and change management](references/safety-and-change-management.md)
 - Credentials, collaborators, MCP access, malware, Jetpack, SSH/SFTP, and external services: [security and access](references/security-and-access.md)

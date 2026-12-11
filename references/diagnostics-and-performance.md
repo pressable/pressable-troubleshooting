@@ -65,14 +65,14 @@ Sources: [PHP Workers and Concurrency](https://pressable.com/knowledgebase/php-w
 Do not merge browser-visible `403`, `406`, `429`, and origin `599` events into one diagnosis.
 
 - A documented Pressable WAF block uses `406`; a `403` requires investigation of application plugins, external proxies/services, crawler verification, and edge challenges as well as possible platform involvement.
-- A logged `429` can reflect rate controls. A browser-visible `429` may correlate with a resource-related `599` in origin evidence.
+- A logged `429` can reflect rate controls, including crawler rate limiting, so not every `429` is edge-only. A browser-visible `429` may correlate with a resource-related `599` in origin evidence.
 - Automatic Defensive Mode can be a hypothesis during sudden resource pressure even if the user did not enable it manually. Its JavaScript challenge can block crawlers, APIs, webhooks, previews, and monitors that cannot execute it.
-- Edge-handled requests may be absent from origin logs.
+- Edge-handled requests may be absent from origin logs. Customer Webserver Logs are origin-only (7 days); edge logs last about 24 hours and only Support can pull them, so a refusal missing from origin logs may have been handled at the edge.
 - Never infer automatic Defensive Mode from `403` alone or expose, guess, or promise thresholds, durations, decay behavior, exemptions, allowlists, or immediate release. Never use private support cases or another user’s incident to fill gaps in public documentation.
 
-Collect the exact status, body, headers, cookies, URL, method, user agent, source IP, timestamp, and matching origin-log presence. Contact Support when effective edge state requires internal visibility.
+Collect the exact status, body, headers, cookies, URL, method, user agent, source IP, timestamp, and matching origin-log presence. Contact Support when effective edge state requires internal visibility. Edge review needs examples under 24 hours old, with UTC times and full user agents.
 
-Sources: [Understanding 429 Errors](https://pressable.com/knowledgebase/understanding-429-errors-and-edge-cache/), [Why Is My Site Displaying a 406 Error?](https://pressable.com/knowledgebase/why-is-my-site-displaying-a-406-error/).
+Sources: [Understanding 429 Errors](https://pressable.com/knowledgebase/understanding-429-errors/), [Why Is My Site Displaying a 406 Error?](https://pressable.com/knowledgebase/why-is-my-site-displaying-a-406-error/), [Troubleshoot Blocked Bot and Crawler Requests](https://pressable.com/knowledgebase/troubleshoot-blocked-bot-and-crawler-requests/).
 
 ## Performance reasoning guardrails
 
